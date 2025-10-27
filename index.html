@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Character Counter</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>Analyze your text<br><span>in real-time.</span></h1>
+    
+    <textarea id="textInput" placeholder="Type or paste your text here..."></textarea>
+
+    <div class="options">
+      <label><input type="checkbox" id="excludeSpaces"> Exclude Spaces</label>
+      <label><input type="checkbox" id="setLimit"> Set Character Limit</label>
+      <span id="readingTime">Approx. reading time: < 1 minute</span>
+    </div>
+
+    <div class="stats">
+      <div class="box purple">
+        <h2 id="charCount">0</h2>
+        <p>Total Characters</p>
+      </div>
+      <div class="box orange">
+        <h2 id="wordCount">0</h2>
+        <p>Word Count</p>
+      </div>
+      <div class="box red">
+        <h2 id="sentenceCount">0</h2>
+        <p>Sentence Count</p>
+      </div>
+    </div>
+
+    <div class="letter-density">
+      <h3>Letter Density</h3>
+      <ul id="letterList"></ul>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
